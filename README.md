@@ -42,6 +42,13 @@ Setup notes for the Library:
 - Built-in `php -S` ignores `.htaccess`, so `storage/` is not protected there (file names are random, so they can't be guessed).
   On Apache the folder is blocked by `storage/.htaccess`.
 
+## Notes
+Open **Notes** in the top menu (right after Library). Write, edit, search and delete your own text notes
+(`notes.php`) with the **Summernote** rich-text editor (bold, italic, underline, strikethrough, headings, quotes, bullet/numbered lists, links). Optional title, up to 10,000 visible characters per note. Each user only sees their own notes.
+Summernote and jQuery load from the jsDelivr CDN, so the browser needs internet access. Note HTML is cleaned on the server (only a safe list of tags; links must be http/https/mailto) before saving and again before showing. Older plain-text notes still display and can be edited.
+
+Existing database? Run `db_update_notes.sql` once (new installs get the `user_notes` table from `db.sql`).
+
 =======
 # software-project
 

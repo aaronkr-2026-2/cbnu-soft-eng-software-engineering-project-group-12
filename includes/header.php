@@ -14,6 +14,7 @@
     <a href="history.php">History</a>
     <a href="my_words.php">My Words</a>
     <a href="library.php">Library</a>
+    <a href="notes.php">Notes</a>
     <span class="sp"></span>
     <span><?= e($_SESSION['user_name'] ?? '') ?></span>
     <a href="logout.php">Logout</a>

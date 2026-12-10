@@ -11,6 +11,7 @@ nav .sp{flex:1}
 .mean{font-size:1.1rem;margin:6px 0}
 .ex{color:#555;font-size:.95rem}
 input[type=text],input[type=email],input[type=password]{width:100%;padding:10px;margin:6px 0 14px;border:1px solid #ccc;border-radius:8px}
+textarea{width:100%;padding:10px;margin:6px 0 14px;border:1px solid #ccc;border-radius:8px;font:inherit;resize:vertical}
 label{font-weight:600;font-size:.9rem}
 button,.btn{background:#1e3a8a;color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;text-decoration:none;display:inline-block;font-size:.95rem}
 button.alt{background:#64748b}

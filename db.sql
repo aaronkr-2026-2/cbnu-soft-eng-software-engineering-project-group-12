@@ -56,6 +56,17 @@ CREATE TABLE user_files (
   FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
+CREATE TABLE user_notes (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id INT UNSIGNED NOT NULL,
+  title VARCHAR(150) NOT NULL DEFAULT '',
+  content TEXT NOT NULL,
+  created_at DATETIME NOT NULL,
+  updated_at DATETIME NOT NULL,
+  KEY idx_user_updated (user_id, updated_at),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
 INSERT INTO words (korean, romanization, meaning, example_ko, example_en) VALUES
 ('안녕하세요','annyeonghaseyo','Hello','안녕하세요, 만나서 반갑습니다.','Hello, nice to meet you.'),
 ('감사합니다','gamsahamnida','Thank you','도와주셔서 감사합니다.','Thank you for helping me.'),
