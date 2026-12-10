@@ -1,14 +1,14 @@
-
-
 Requires: PHP 7.4+ with mysqli extension, MySQL/MariaDB.
 
 ## Setup
+
 1. Import `db.sql` into your database (creates `korean_app` DB, tables, and 30 starter words).
 2. Open `config.php` and set DB_HOST / DB_USER / DB_PASS / DB_NAME.
 3. Put this whole folder on your PHP server (or run locally: `php -S localhost:8000` from inside the folder).
 4. Visit the site → Register → Login → you'll see today's 10 words.
 
 ## Files
+
 - `config.php` – DB connection + session helpers (only file you must edit)
 - `db.sql` – database schema + starter words
 - `index.php` – redirects to login or today's words
@@ -19,13 +19,16 @@ Requires: PHP 7.4+ with mysqli extension, MySQL/MariaDB.
 - `assets/style.css` – styling
 
 ## How the daily words work
+
 Each time a logged-in user opens `words.php` on a new calendar day, the
 app picks the next `WORDS_PER_DAY` (10, set in config.php) words they have
 never been given, from the `words` table, and locks them in for that date.
 Add more rows to `words` any time to give users more days of content.
 
 ## Library (PDF books and images)
+
 Open **Library** in the top menu. It has two tabs:
+
 - **PDF Books** – upload PDFs, read them inside the app (`read_book.php`), download or delete them.
 - **Images** – upload JPG / PNG / GIF / WebP images, view them full size, download or delete them.
 
@@ -34,6 +37,7 @@ Each user only ever sees and deletes their own files. Files are saved in `storag
 are only served through `file.php`, which checks who is logged in.
 
 Setup notes for the Library:
+
 - Existing database? Run `db_update_library.sql` once (new installs get the tables from `db.sql`).
 - PHP's default upload limit is only 2 MB. `.user.ini` (PHP-FPM) and `.htaccess` (Apache mod_php) raise it.
   With the built-in server, start it like this:
@@ -43,6 +47,7 @@ Setup notes for the Library:
   On Apache the folder is blocked by `storage/.htaccess`.
 
 ## Notes
+
 Open **Notes** in the top menu (right after Library). Write, edit, search and delete your own text notes
 (`notes.php`) with the **Summernote** rich-text editor (bold, italic, underline, strikethrough, headings, quotes, bullet/numbered lists, links). Optional title, up to 10,000 visible characters per note. Each user only sees their own notes.
 Summernote and jQuery load from the jsDelivr CDN, so the browser needs internet access. Note HTML is cleaned on the server (only a safe list of tags; links must be http/https/mailto) before saving and again before showing. Older plain-text notes still display and can be edited.
@@ -50,6 +55,7 @@ Summernote and jQuery load from the jsDelivr CDN, so the browser needs internet 
 Existing database? Run `db_update_notes.sql` once (new installs get the `user_notes` table from `db.sql`).
 
 =======
+
 # software-project
 
 ## Team Software Engineering Projects
@@ -101,9 +107,14 @@ Every time you update your project, please make a note of what you did in the `A
 
 ```markdown
 ## [Milestone name] — [Date]
+
 **Tool(s) used:**
 **What I asked for:**
 **What I kept as-is:**
 **What I changed or rejected, and why:**
 **Something the AI got wrong that I had to catch:**
->>>>>>> fdd8a7a762cce7911c3105c72b7c1f3a98a9985e
+
+> > > > > > > fdd8a7a762cce7911c3105c72b7c1f3a98a9985e
+
+add full request testing
+```
